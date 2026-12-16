@@ -35,6 +35,7 @@
   <table>
     <tr><th>When</th><th>What is sent</th><th>To whom</th></tr>
     <tr><td>Always (opening the app)</td><td>Normal web requests (your IP address, browser type)</td><td>GitHub Pages, which hosts the app, and Google Fonts, which supplies the lettering.</td></tr>
+    <tr><td>The download count (website version, from version 2.26)</td><td>When you install the app from its website, one is added to its download count. The app's name is all we get, nothing about you or your phone. The website version also looks up that count about once a day, to show it beside the version number.</td><td>Our relay (a Google Apps Script run by Marvel Corp). The Google Play app sends nothing for this.</td></tr>
     <tr><td>Always (weather)</td><td>The city or ZIP code you enter, then that place's map location</td><td>Open-Meteo (place search, and weather for places the US National Weather Service doesn't cover). From version 2.25, weather for US places comes from the US National Weather Service (weather.gov) instead. Versions before 2.25 use Open-Meteo for all weather. For US ZIP codes and US city and state names, also Zippopotam.us.</td></tr>
     <tr><td>If you look a car up by its VIN</td><td>The VIN you type or scan</td><td>NHTSA's free vehicle decoder (vPIC, U.S. Department of Transportation), which returns the year, make, model, trim and engine.</td></tr>
     <tr><td>When you check a car for recalls</td><td>The car's year, make and model (not the VIN)</td><td>NHTSA's free recalls service (U.S. Department of Transportation).</td></tr>
